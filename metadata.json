@@ -1,0 +1,5 @@
+{
+  "name": "JERRY数字爆破",
+  "description": "一款快节奏的数学消除游戏。选择数字使其总和等于目标值，在方块堆积到顶部前将其消除。",
+  "requestFramePermissions": []
+}
